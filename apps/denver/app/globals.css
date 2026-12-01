@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.building-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 10;
+    width: 250px;
+    height: 100%;
+    overflow-y: auto;
+    background: #111827;
+    color: white;
+    border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.building-panel__content {
+    padding: 24px 18px;
+}
+
+.building-panel__close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    border: 0;
+    background: transparent;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.building-panel__eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: #94a3b8;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+}
+
+.building-panel h2 {
+    margin: 0 0 28px;
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.building-panel__details {
+    display: grid;
+    gap: 20px;
+}
+
+.building-panel__details div {
+    display: grid;
+    gap: 5px;
+}
+
+.building-panel__details span,
+.building-panel__footer {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.building-panel__details strong {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.building-panel__footer {
+    margin-top: 32px;
+}
