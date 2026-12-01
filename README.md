@@ -39,10 +39,10 @@ These associations are estimates, not verified construction histories.
 | Frontend | Next.js, React, TypeScript |
 | Mapping | MapLibre GL, OpenFreeMap |
 | State management | Zustand, TanStack Query |
-| Database | PostgreSQL, PostGIS |
+| Database | PostgreSQL(Supabase), PostGIS |
 | Data processing | Python |
 | Package management | pnpm |
-| Hosting | Vercel (planned) |
+| Hosting | Vercel |
 
 ## 🚀 Deployment
 

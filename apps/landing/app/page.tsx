@@ -95,7 +95,7 @@ export default function Home() {
 
         {/* Footer */}
         <footer className="flex flex-col gap-4 border-t border-zinc-200 py-8 text-xs text-zinc-500 dark:border-zinc-800 dark:text-zinc-400 sm:flex-row sm:items-center sm:justify-between">
-          <span>© {new Date().getFullYear()} TheChangingCity</span>
+          <span>© 2026 TheChangingCity</span>
 
           <nav className="flex flex-wrap gap-x-6 gap-y-2">
             <a href="/privacy-policy" className="hover:text-zinc-950 dark:hover:text-zinc-50">
