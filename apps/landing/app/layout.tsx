@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://thechangingcity.com"),
+  metadataBase: new URL("https://thechangingcity-gamma.vercel.app/"),
 
   title: {
     default: "TheChangingCity | Explore Urban Development",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "TheChangingCity | Explore Urban Development",
     description:
       "Explore how cities grow, one building at a time.",
-    url: "https://thechangingcity.com",
+    url: "https://thechangingcity-gamma.vercel.app/",
   },
 
   robots: {

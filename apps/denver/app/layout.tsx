@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://denver.thechangingcity.com"),
+  metadataBase: new URL("https://denver-thechangingcity.vercel.app/"),
   title: {
     default: "Denver Building & Development Explorer",
     template: "%s | TheChangingCity",

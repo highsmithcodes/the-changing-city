@@ -5,7 +5,7 @@ const cities = [
     region: "Colorado",
     description:
       "Explore buildings, construction permits, and urban development over time.",
-    href: "https://denver.thechangingcity.com",
+    href: "https://denver-thechangingcity.vercel.app/",
     available: true,
   },
 ];

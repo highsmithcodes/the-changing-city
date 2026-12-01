@@ -136,8 +136,10 @@ export default function DenverMap() {
     useEffect(() => {
         if (!map) return;
 
+        const currentMap = map;
+
         function updateBounds() {
-            const mapBounds = map.getBounds();
+            const mapBounds = currentMap.getBounds();
 
             setBounds({
                 west: mapBounds.getWest(),
